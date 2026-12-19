@@ -1,0 +1,8 @@
+{
+  "name": "Remix KARE SIS - Kalasalingam Academy of Research and Education",
+  "description": "Student Information System (SIS) portal for Kalasalingam Academy of Research and Education (Deemed to be University). Access attendance, CIA marks, semester grade sheets, course registration, hall tickets, fee payments, and student services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
